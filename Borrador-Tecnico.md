@@ -24,12 +24,12 @@ El proyecto tiene como alcance el diseño e implementación de un núcleo de sis
 No se busca crear un sistema operativo real ni interactuar con hardware físico, sino modelar su comportamiento de manera controlada mediante el núcleo de un Sistema Operativo.
 
 ## Supuestos
-	1.	La simulación se ejecuta sobre un único procesador lógico.
-	2.	La memoria principal posee un número fijo de marcos; el tamaño de página es constante para todos los procesos.
-	3.	Los fallos de página generan una interrupción simulada, provocando la carga de la página requerida desde disco.
-	4.	Las operaciones de entrada/salida son bloqueantes y su tiempo de respuesta está definido.
-	5.	Los mecanismos de sincronización bloquean y despiertan procesos.
-	6.	Las métricas de desempeño se registran en archivos de salida.
+* La simulación se ejecuta sobre un único procesador lógico.
+* La memoria principal posee un número fijo de marcos; el tamaño de página es constante para todos los procesos.
+* Los fallos de página generan una interrupción simulada, provocando la carga de la página requerida desde disco.
+* Las operaciones de entrada/salida son bloqueantes y su tiempo de respuesta está definido.
+* Los mecanismos de sincronización bloquean y despiertan procesos.
+* Las métricas de desempeño se registran en archivos de salida.
 
 ## Arquitectura
 <img width="975" height="226" alt="image" src="https://github.com/user-attachments/assets/bcea7e54-5ebd-4acf-af69-9f99a3d2790e" />
