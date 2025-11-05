@@ -61,3 +61,12 @@ El simulador ejecuta diferentes planificadores (FCFS, SJF, RR o Priority) encarg
 
 El usuario puede suspender manualmente un proceso activo.
 Si el proceso existe y está en ejecución, se transfiere al estado Suspendido, donde permanece inactivo hasta ser reanudado mediante el comando **resume**, que lo devuelve al estado Ready. En caso de que el proceso no exista o no esté activo, el sistema genera un mensaje de error informando la condición.
+
+### 4) Terminación y liberación de recursos
+
+Cuando un proceso finaliza su ejecución o el usuario ejecuta el comando **kill**, este pasa al estado Terminated.
+Durante esta etapa, el sistema libera la memoria y limpia los recursos asociados al proceso. Si el usuario elige la opción “Finalizar simulador”, se realiza una limpieza general de todos los recursos antes del cierre del programa, garantizando una finalización ordenada del sistema.
+---
+## Interpretación del flujo de ejecución
+---
+El flujo incluye múltiples decisiones condicionales que verifican la existencia, el estado y la validez de cada proceso antes de permitir una transición. También se contemplan los mecanismos de sincronización y los cambios de contexto entre procesos **(Running/Ready)**, reflejando cómo el simulador administra la ejecución concurrente de manera controlada. Finalmente, el diagrama concluye con el bloque de Fin del simulador, donde todos los recursos y estructuras internas son liberados correctamente. Este flujo resume el comportamiento global del sistema, mostrando las transiciones entre los estados New, Ready, Running, Waiting, Suspended y Terminated, así como la coordinación entre los distintos subsistemas que conforman el simulador.
