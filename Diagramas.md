@@ -1,10 +1,14 @@
 # Diagrama de MÓDULOS
 ---
 <img width="741" height="467" alt="modulos_so drawio" src="https://github.com/user-attachments/assets/798ce4a5-66fd-42f3-ab76-08cfed2c684f" />
+
 ---
+
 Nuestro diagrama muestra la estructura modular del simulador, diseñado bajo un enfoque de componentes independientes que se comunican entre sí mediante una interfaz central de comandos.Cada módulo representa una funcionalidad específica del sistema, similar a la arquitectura de un sistema operativo real, pero implementada de forma simplificada para cumplir los propósitos planteados en la entrega.
 
 En la parte superior se encuentra el CLI / main.cpp, que actúa como el núcleo de interacción del usuario y a su vez como el nucleo principal de nuestro sistema. Este módulo recibe las instrucciones ingresadas por consola y las dirige al subsistema correspondiente segun la instruccion obtenida, es decir, que no realiza operaciones directamente, sino que coordina y comunica los diferentes módulos del simulador. Asi, como tenemos un modulo principal que centraliza nuestro proceso tambien tenemos los cinco módulos funcionales principales. 
+
+# Modulos
 
 ## 1) Modulo de ProcessManager
 Este modulo esta encargado de la gestión de proceso; Permitiendo crear, listar, suspender, reanudar y terminar los procesos. Cada proceso mantiene la información como su PID, estado, prioridad y ráfaga de CPU. Este módulo se comunica con los planificadores de CPU, ya que los procesos creados aquí serán posteriormente gestionados por los algoritmos de planificación para lograr integrar nuestro sistema operativo.
@@ -19,7 +23,9 @@ Este es el que representa los algoritmos de administración y reemplazo de pági
 Este módulo agrupa las funcionalidades de sincronización de hilos y gestión de recursos compartidos, a su vez implementa el clásico problema Productor–Consumidor mediante SharedBuffer y el uso de semáforos y de mutex. Este representa la interacción del sistema operativo con la entrada/salida y los mecanismos de exclusión mutua.
 
 ## 5) Modulo de Disco
+
 Este esta encargado de simular la planificación del acceso al disco mediante algoritmos como FCFS, SSTF y SCAN; Este módulo muestra cómo el sistema administra las solicitudes de lectura/escritura, optimizando el movimiento del cabezal para reducir la latencia.
+
 ---
 # Explicación de interacciones 
 
