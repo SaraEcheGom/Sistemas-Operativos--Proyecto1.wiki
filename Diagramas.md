@@ -7,6 +7,7 @@
 Nuestro diagrama muestra la estructura modular del simulador, diseñado bajo un enfoque de componentes independientes que se comunican entre sí mediante una interfaz central de comandos.Cada módulo representa una funcionalidad específica del sistema, similar a la arquitectura de un sistema operativo real, pero implementada de forma simplificada para cumplir los propósitos planteados en la entrega.
 
 En la parte superior se encuentra el CLI / main.cpp, que actúa como el núcleo de interacción del usuario y a su vez como el nucleo principal de nuestro sistema. Este módulo recibe las instrucciones ingresadas por consola y las dirige al subsistema correspondiente segun la instruccion obtenida, es decir, que no realiza operaciones directamente, sino que coordina y comunica los diferentes módulos del simulador. Asi, como tenemos un modulo principal que centraliza nuestro proceso tambien tenemos los cinco módulos funcionales principales. 
+---
 
 ## Modulos
 
@@ -28,6 +29,7 @@ Este esta encargado de simular la planificación del acceso al disco mediante al
 
 ---
 ## Explicación de interacciones 
+---
 
 Las flechas principales con un color azul representan las llamadas directas que el CLI realiza a cada módulo según el comando del usuario, un claro ejemplo de esto es que al ejecutar new o ps, el CLI interactúa con ProcessManager; al usar memdemo o pffdemo, se comunica con el módulo de Memoria. Estas conexiones nos muestran el flujo de control principal de nuestro sistema.
 
@@ -66,6 +68,7 @@ Si el proceso existe y está en ejecución, se transfiere al estado Suspendido, 
 
 Cuando un proceso finaliza su ejecución o el usuario ejecuta el comando **kill**, este pasa al estado Terminated.
 Durante esta etapa, el sistema libera la memoria y limpia los recursos asociados al proceso. Si el usuario elige la opción “Finalizar simulador”, se realiza una limpieza general de todos los recursos antes del cierre del programa, garantizando una finalización ordenada del sistema.
+
 ---
 ## Interpretación del flujo de ejecución
 ---
