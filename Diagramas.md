@@ -45,7 +45,19 @@ Nuestro diagrama de flujo muestra de forma detallada el funcionamiento interno y
 A partir de este punto, el usuario puede crear, listar, ejecutar, suspender, reanudar o terminar procesos, así como visualizar el estado de la memoria o limpiar recursos.
 
 ---
-# Descripción del flujo general del simulador
+## Descripción del flujo general del simulador
 ---
+Cada acción del menú principal desencadena un flujo interno que sigue una lógica condicional definida, abarcando todas las fases del ciclo de vida de un proceso dentro del sistema. A continuación, se describen las etapas principales que componen este flujo:
 
+### 1) Creación y gestión de procesos
 
+Cuando se crea un proceso, el sistema le asigna un PID y un espacio en memoria, agregándolo a la cola de listos (Ready) desde donde el planificador de CPU puede seleccionarlo para su ejecución. Si el usuario solicita listar procesos, el simulador muestra el estado actual, la prioridad y la información general de cada uno.
+
+### 2) Planificación y ejecución
+
+El simulador ejecuta diferentes planificadores (FCFS, SJF, RR o Priority) encargados de determinar el orden de ejecución de los procesos. Si existen procesos en la cola de listos, se realiza un dispatch que cambia su estado de Ready → Running, iniciando la simulación de la ráfaga de CPU. Cuando un proceso requiere una operación de entrada/salida (I/O), pasa al estado Waiting, se simula la operación y luego regresa a Ready, listo para continuar su ejecución.
+
+### 3) Suspensión y reanudación de procesos
+
+El usuario puede suspender manualmente un proceso activo.
+Si el proceso existe y está en ejecución, se transfiere al estado Suspendido, donde permanece inactivo hasta ser reanudado mediante el comando **resume**, que lo devuelve al estado Ready. En caso de que el proceso no exista o no esté activo, el sistema genera un mensaje de error informando la condición.
