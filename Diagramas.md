@@ -1,4 +1,4 @@
-# Diagrama de MÓDULOS
+# Diagrama de Módulos
 ---
 <img width="741" height="467" alt="modulos_so drawio" src="https://github.com/user-attachments/assets/798ce4a5-66fd-42f3-ab76-08cfed2c684f" />
 
@@ -36,4 +36,16 @@ Por otra parte, las flechas internas de color negro representan las relaciones c
 * Los procesos en ejecución acceden a páginas de memoria. 
 * Los módulos de Sincronización y Disco sirven como apoyo para operaciones de entrada/salida y concurrencia.
 ---
+# Diagrama de Flujos de Procesos
+---
+<img width="1511" height="1581" alt="Diagrama de flujo drawio" src="https://github.com/user-attachments/assets/470f3331-9942-46ca-9623-f3e2d7c7bdb0" />
+
+---
+Nuestro diagrama de flujo muestra de forma detallada el funcionamiento interno y el ciclo de vida de los procesos dentro del simulador del sistema operativo. Representa paso a paso las decisiones, estados y operaciones que realiza el sistema desde su inicio hasta el fin de la simulación, integrando la interacción del usuario con los distintos módulos del programa. En la parte superior, el flujo comienza con el inicio del simulador y la inicialización de los sistemas, tras lo cual se despliega el menú principal que ofrece las distintas opciones de gestión.
+A partir de este punto, el usuario puede crear, listar, ejecutar, suspender, reanudar o terminar procesos, así como visualizar el estado de la memoria o limpiar recursos.
+
+---
+# Descripción del flujo general del simulador
+---
+
 
